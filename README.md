@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/RJM108-code/My-LeetCode-Activity/tree/master/0463-island-perimeter) |
 | [0485-max-consecutive-ones](https://github.com/RJM108-code/My-LeetCode-Activity/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/RJM108-code/My-LeetCode-Activity/tree/master/0496-next-greater-element-i) |
+| [0500-keyboard-row](https://github.com/RJM108-code/My-LeetCode-Activity/tree/master/0500-keyboard-row) |
 | [0643-maximum-average-subarray-i](https://github.com/RJM108-code/My-LeetCode-Activity/tree/master/0643-maximum-average-subarray-i) |
 | [0740-delete-and-earn](https://github.com/RJM108-code/My-LeetCode-Activity/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/RJM108-code/My-LeetCode-Activity/tree/master/0746-min-cost-climbing-stairs) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/RJM108-code/My-LeetCode-Activity/tree/master/0409-longest-palindrome) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/RJM108-code/My-LeetCode-Activity/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/RJM108-code/My-LeetCode-Activity/tree/master/0496-next-greater-element-i) |
+| [0500-keyboard-row](https://github.com/RJM108-code/My-LeetCode-Activity/tree/master/0500-keyboard-row) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/RJM108-code/My-LeetCode-Activity/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0740-delete-and-earn](https://github.com/RJM108-code/My-LeetCode-Activity/tree/master/0740-delete-and-earn) |
 | [0771-jewels-and-stones](https://github.com/RJM108-code/My-LeetCode-Activity/tree/master/0771-jewels-and-stones) |
@@ -233,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/RJM108-code/My-LeetCode-Activity/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/RJM108-code/My-LeetCode-Activity/tree/master/0415-add-strings) |
 | [0434-number-of-segments-in-a-string](https://github.com/RJM108-code/My-LeetCode-Activity/tree/master/0434-number-of-segments-in-a-string) |
+| [0500-keyboard-row](https://github.com/RJM108-code/My-LeetCode-Activity/tree/master/0500-keyboard-row) |
 | [0541-reverse-string-ii](https://github.com/RJM108-code/My-LeetCode-Activity/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/RJM108-code/My-LeetCode-Activity/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0678-valid-parenthesis-string](https://github.com/RJM108-code/My-LeetCode-Activity/tree/master/0678-valid-parenthesis-string) |
